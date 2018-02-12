@@ -28,15 +28,30 @@ compmgmt.msc
 //system configuration GUI
 msconfig
 
+//services GUI
 services.msc
+
+//directx diagnostic tool GUI
 dxdiag
+
+//print system information
 systeminfo
-fsmgmt.msc - shared folders , vezi si cine e conectat in momentu respectiv la sheru tau
-regedit - registry editor
-diskmgmt.msc - disk management , informatii partitii
-cleanmgr - disk cleanup utility
-charmap - character map
+
+//shared folders activity GUI
+fsmgmt.msc
+
+//registry editor GUI
+regedit
+
+//disk management GUI , partition information
+diskmgmt.msc
+
+//disk cleanup utility GUI
+cleanmgr
+
+//character map
+charmap
+
+//open temp/ folder
 %temp%
-{.console}
-O lista mult mai completa o gasiti aici
-{link}http://ro.wikipedia.org/wiki/Comanda_Run{.link}
+```
