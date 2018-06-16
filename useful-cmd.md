@@ -54,4 +54,8 @@ charmap
 
 //open temp/ folder
 %temp%
+
+//HDD S.M.A.R.T. STATUS
+WMIC
+DISKDRIVE GET STATUS
 ```
