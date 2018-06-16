@@ -56,6 +56,6 @@ charmap
 %temp%
 
 //HDD S.M.A.R.T. STATUS
-WMIC
-DISKDRIVE GET STATUS
+wmic
+diskdrive get status
 ```
