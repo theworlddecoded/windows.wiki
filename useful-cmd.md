@@ -1,8 +1,9 @@
 ### Windows10 
 
+```less
 components rating
 get-wmiobject -class win32_winsat
-
+```
 
 ### Windows7
 ```less
