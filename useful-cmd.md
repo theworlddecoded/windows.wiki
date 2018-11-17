@@ -1,14 +1,14 @@
 ### Windows10 
 
 ```less
-// components rating
+//components rating
 get-wmiobject -class win32_winsat
 ```
 
 ### Windows7
 ```less
 
-// flush DNS
+//flush DNS
 ipconfig /flushdns
 
 //print mac address
