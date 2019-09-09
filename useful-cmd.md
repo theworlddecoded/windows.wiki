@@ -1,6 +1,8 @@
 ### Windows10 GOD MODE
+```less
 make a new folder and rename it to: GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}
 and you will enable a powerfull pannel
+```
 
 ### Windows10 
 
