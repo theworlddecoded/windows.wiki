@@ -11,6 +11,9 @@ and you will enable a powerfull pannel
 ```less
 //components rating
 get-wmiobject -class win32_winsat
+
+//show DNS searches from PC
+ipconfig/displaydns
 ```
 
 ### Windows7
