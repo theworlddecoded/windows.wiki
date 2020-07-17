@@ -31,6 +31,9 @@ netstat -o
 //kill the PID 3700
 taskkill /PID 3700
 
+//kill all chrome windows open
+taskkill /F /IM IEDriverServer32.exe
+
 //change administrator password
 net user Administrator *
 
