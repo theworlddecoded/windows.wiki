@@ -8,16 +8,22 @@ and you will enable a powerfull pannel
 
 ### Windows10 
 
+### POWER SHELL
 ```less
 //components rating
 get-wmiobject -class win32_winsat
+```
 
+```less
 //show DNS searches from PC
 ipconfig/displaydns
 ```
 
-### Windows7
+### CMD
 ```less
+
+//start .
+opens current directory in windows explorer
 
 //flush DNS
 ipconfig /flushdns
