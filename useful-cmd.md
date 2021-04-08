@@ -22,8 +22,8 @@ ipconfig/displaydns
 ### CMD
 ```less
 
-//start .
-opens current directory in windows explorer
+//opens current directory in windows explorer
+start .
 
 //flush DNS
 ipconfig /flushdns
