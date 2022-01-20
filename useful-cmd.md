@@ -22,6 +22,9 @@ ipconfig/displaydns
 ### CMD
 ```less
 
+//scan all protected system files, and replace corrupted files
+sfc /scannow
+
 //opens current directory in windows explorer
 start .
 
