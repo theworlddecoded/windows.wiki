@@ -16,7 +16,7 @@ get-wmiobject -class win32_winsat
 
 ```less
 //show DNS searches from PC
-ipconfig/displaydns
+ipconfig /displaydns
 ```
 
 ### CMD
