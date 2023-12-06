@@ -22,6 +22,9 @@ ipconfig/displaydns
 ### CMD
 ```less
 
+//info about wireless network standards and speed
+netsh wlan show drivers
+
 //scan all protected system files, and replace corrupted files
 sfc /scannow
 
