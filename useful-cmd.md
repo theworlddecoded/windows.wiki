@@ -22,6 +22,9 @@ ipconfig /displaydns
 ### CMD
 ```less
 
+//install and bypass windows user
+Shift + F10 and type OOBE\BYPASSNRO
+
 //info about wireless network standards and speed
 netsh wlan show drivers
 
